@@ -2,6 +2,10 @@
 
 A responsive and user-friendly Daily Task Planner application that helps users organize daily activities, manage tasks, and track their productivity.
 
+## Application Screenshot
+
+![Daily Task Planner](daily-task-planner.png)
+
 ## Live Demo
 
 **[Open Daily Task Planner](https://sarveshwar10.github.io/daily-task-planner/)**
